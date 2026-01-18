@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>7S4E</title>
+<style>
+body{
+margin:0;
+height:100vh;
+background:#000;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-family:Arial;
+overflow:hidden;
+}
+h1{font-size:60px;letter-spacing:6px;}
+a{
+color:#5865F2;
+text-decoration:none;
+font-size:18px;
+margin-top:15px;
+display:inline-block;
+}
+audio{margin-top:25px;}
+.snow{
+position:absolute;
+width:6px;
+height:6px;
+background:white;
+border-radius:50%;
+animation:fall linear infinite;
+}
+@keyframes fall{
+from{transform:translateY(-10px);}
+to{transform:translateY(110vh);}
+}
+</style>
+</head>
+<body>
+
+<div style="text-align:center;z-index:2">
+<h1>7S4E</h1>
+<a href="https://discord.gg/CDBnBfKXFz" target="_blank">
+discord.gg/CDBnBfKXFz
+</a>
+<br>
+<audio controls autoplay loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<script>
+for(let i=0;i<80;i++){
+let s=document.createElement("div");
+s.className="snow";
+s.style.left=Math.random()100+"vw";
+s.style.animationDuration=(3+Math.random()5)+"s";
+s.style.opacity=Math.random();
+document.body.appendChild(s);
+}
+</script>
+
+</body>
+</html>
